@@ -1,0 +1,13 @@
+student_id,card_id,experiment_id,seed,backbone,weights,input_size,augmentation,n_train,epochs,batch_size,optimizer,learning_rate,best_epoch,checkpoint_path,training_seconds
+23525024,K08,E1,11,MobileNetV2,IMAGENET1K_V1,128,none,250,30,64,Adam,0.001,10,checkpoints/E1_seed11.pt,0.2858
+23525024,K08,E1,22,MobileNetV2,IMAGENET1K_V1,128,none,250,30,64,Adam,0.001,9,checkpoints/E1_seed22.pt,0.2514
+23525024,K08,E1,33,MobileNetV2,IMAGENET1K_V1,128,none,250,30,64,Adam,0.001,10,checkpoints/E1_seed33.pt,0.3027
+23525024,K08,E2,11,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,250,30,64,Adam,0.001,9,checkpoints/E2_seed11.pt,0.3032
+23525024,K08,E2,22,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,250,30,64,Adam,0.001,19,checkpoints/E2_seed22.pt,0.2862
+23525024,K08,E2,33,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,250,30,64,Adam,0.001,16,checkpoints/E2_seed33.pt,0.3863
+23525024,K08,E3,11,MobileNetV2,IMAGENET1K_V1,128,none,1000,30,64,Adam,0.001,11,checkpoints/E3_seed11.pt,0.7024
+23525024,K08,E3,22,MobileNetV2,IMAGENET1K_V1,128,none,1000,30,64,Adam,0.001,7,checkpoints/E3_seed22.pt,0.7294
+23525024,K08,E3,33,MobileNetV2,IMAGENET1K_V1,128,none,1000,30,64,Adam,0.001,11,checkpoints/E3_seed33.pt,0.9552
+23525024,K08,E4,11,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,1000,30,64,Adam,0.001,11,checkpoints/E4_seed11.pt,0.9707
+23525024,K08,E4,22,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,1000,30,64,Adam,0.001,17,checkpoints/E4_seed22.pt,1.0968
+23525024,K08,E4,33,MobileNetV2,IMAGENET1K_V1,128,blur+rotation,1000,30,64,Adam,0.001,23,checkpoints/E4_seed33.pt,1.3206

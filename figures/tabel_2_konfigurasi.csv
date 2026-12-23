@@ -1,0 +1,21 @@
+parameter,nilai
+NIM / kartu,23525024 / K08
+Dataset,torchvision.datasets.CIFAR10 (subset terkontrol)
+Backbone (beku),MobileNetV2
+Bobot pretrained,IMAGENET1K_V1
+Resolusi input,"128x128, bilinear, antialias=True"
+Normalisasi,"mean [0.485, 0.456, 0.406], std [0.229, 0.224, 0.225]"
+Dimensi fitur,1280
+Trainable layer,"Linear(1280, 10)"
+"Augmentasi training (E2, E4)","blur, rotation"
+Loss,CrossEntropyLoss; E2/E4: 0.5*CE(bersih) + 0.5*CE(augmentasi)
+Optimizer,Adam
+Learning rate,0.001
+Weight decay,0.0
+Batch size head,64
+Epoch,30
+Scheduler / early stopping,None / None
+Pemilihan checkpoint,macro-F1 validation bersih tertinggi; seri -> epoch lebih awal
+Split seed,train/val: 2026 + class_id; test: 3026 + class_id
+Training seeds,"11, 22, 33"
+Shuffle seed,training_seed + 1000

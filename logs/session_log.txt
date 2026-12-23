@@ -1,0 +1,67 @@
+[2026-11-18T08:52:59+07:00] Sesi dimulai | mode=TRAIN | device ekstraksi=cuda | GPU=Tesla T4
+[2026-11-18T08:58:22+07:00] CIFAR-10 dimuat | train resmi=50000 | test resmi=10000
+[2026-11-18T08:58:22+07:00] split_manifest.csv ditulis: 2500 baris.
+[2026-11-18T08:58:25+07:00] Memuat backbone MobileNetV2 / IMAGENET1K_V1 ke cuda
+[2026-11-18T08:58:28+07:00] cache train_clean | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:29+07:00] cache train_clean | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:29+07:00] cache train_clean | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:29+07:00] cache train_clean | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:30+07:00] cache train_aug | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:31+07:00] cache train_aug | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:31+07:00] cache train_aug | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:32+07:00] cache train_aug | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:33+07:00] cache val_clean | chunk 1/2 selesai (250/500)
+[2026-11-18T08:58:33+07:00] cache val_clean | chunk 2/2 selesai (500/500)
+[2026-11-18T08:58:33+07:00] cache test_bersih | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:33+07:00] cache test_bersih | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:34+07:00] cache test_bersih | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:34+07:00] cache test_bersih | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:34+07:00] cache test_gelap_ringan | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:35+07:00] cache test_gelap_ringan | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:35+07:00] cache test_gelap_ringan | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:35+07:00] cache test_gelap_ringan | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:36+07:00] cache test_gelap_sedang | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:36+07:00] cache test_gelap_sedang | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:37+07:00] cache test_gelap_sedang | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:37+07:00] cache test_gelap_sedang | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:38+07:00] cache test_blur_ringan | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:38+07:00] cache test_blur_ringan | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:39+07:00] cache test_blur_ringan | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:40+07:00] cache test_blur_ringan | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:40+07:00] cache test_blur_sedang | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:41+07:00] cache test_blur_sedang | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:42+07:00] cache test_blur_sedang | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:42+07:00] cache test_blur_sedang | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:43+07:00] cache test_rotasi_ringan | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:43+07:00] cache test_rotasi_ringan | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:44+07:00] cache test_rotasi_ringan | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:44+07:00] cache test_rotasi_ringan | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:45+07:00] cache test_rotasi_sedang | chunk 1/4 selesai (250/1000)
+[2026-11-18T08:58:45+07:00] cache test_rotasi_sedang | chunk 2/4 selesai (500/1000)
+[2026-11-18T08:58:46+07:00] cache test_rotasi_sedang | chunk 3/4 selesai (750/1000)
+[2026-11-18T08:58:47+07:00] cache test_rotasi_sedang | chunk 4/4 selesai (1000/1000)
+[2026-11-18T08:58:47+07:00] Ekstraksi selesai | chunk baru=38 | waktu=21.4 detik
+[2026-11-18T08:58:47+07:00] Head awal dibuat untuk seed 11
+[2026-11-18T08:58:47+07:00] E1 seed 11 | best_epoch=10 | val_macro_f1=0.7617 | 0.3 detik
+[2026-11-18T08:58:48+07:00] E2 seed 11 | best_epoch=9 | val_macro_f1=0.7447 | 0.3 detik
+[2026-11-18T08:58:48+07:00] E3 seed 11 | best_epoch=11 | val_macro_f1=0.8160 | 0.7 detik
+[2026-11-18T08:58:49+07:00] E4 seed 11 | best_epoch=11 | val_macro_f1=0.8052 | 1.0 detik
+[2026-11-18T08:58:49+07:00] Head awal dibuat untuk seed 22
+[2026-11-18T08:58:50+07:00] E1 seed 22 | best_epoch=9 | val_macro_f1=0.7574 | 0.3 detik
+[2026-11-18T08:58:50+07:00] E2 seed 22 | best_epoch=19 | val_macro_f1=0.7452 | 0.3 detik
+[2026-11-18T08:58:51+07:00] E3 seed 22 | best_epoch=7 | val_macro_f1=0.8112 | 0.7 detik
+[2026-11-18T08:58:52+07:00] E4 seed 22 | best_epoch=17 | val_macro_f1=0.7981 | 1.1 detik
+[2026-11-18T08:58:52+07:00] Head awal dibuat untuk seed 33
+[2026-11-18T08:58:52+07:00] E1 seed 33 | best_epoch=10 | val_macro_f1=0.7653 | 0.3 detik
+[2026-11-18T08:58:53+07:00] E2 seed 33 | best_epoch=16 | val_macro_f1=0.7664 | 0.4 detik
+[2026-11-18T08:58:54+07:00] E3 seed 33 | best_epoch=11 | val_macro_f1=0.8087 | 1.0 detik
+[2026-11-18T08:58:55+07:00] E4 seed 33 | best_epoch=23 | val_macro_f1=0.8100 | 1.3 detik
+[2026-11-18T08:58:55+07:00] experiment_manifest.csv ditulis: 12 baris.
+[2026-11-18T08:58:58+07:00] metrics.csv (84 baris) dan predictions.csv (84000 baris) ditulis.
+[2026-11-21T19:02:25+07:00] Sesi dimulai, mode=TRAIN, device ekstraksi=cuda, GPU=Tesla T4
+[2026-11-21T19:25:35+07:00] CIFAR-10 dimuat, train resmi=50000, test resmi=10000
+[2026-11-21T19:25:35+07:00] split_manifest.csv sudah ada dan identik dengan split yang dibangun ulang.
+[2026-11-21T19:25:44+07:00] Ekstraksi selesai, chunk baru=0, waktu=5.2 detik
+[2026-11-21T19:26:31+07:00] experiment_manifest.csv ditulis: 12 baris.
+[2026-11-21T19:26:39+07:00] metrics.csv (84 baris) dan predictions.csv (84000 baris) ditulis.
+[2026-11-21T19:27:05+07:00] checksums.sha256 ditulis: 58 berkas
